@@ -27,7 +27,7 @@ copyright = '2020 - 2026, FAIR Wizard Team'
 author = 'FAIR Wizard Team'
 
 # The full version, including alpha/beta/rc tags
-version = release = '5.0'
+version = release = '5.1'
 
 rst_prolog = f"""
 
