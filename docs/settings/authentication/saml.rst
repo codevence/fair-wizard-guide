@@ -52,7 +52,7 @@ Open the saved configuration. It shows the addresses to register with the identi
 
 Use the values displayed by the instance. Service-provider XML metadata is available at the displayed Entity ID with ``/metadata`` appended. Provide that metadata and the displayed addresses to the identity or federation administrator for registration.
 
-Agree which user attributes will be released, including email and name information. If the institution uses different attribute names or needs custom access assignments, arrange the mapping with the FAIR Wizard team and review the :doc:`login automation </administration/automations>`.
+Agree which user attributes will be released, including email and name information. If the institution uses different attribute names or needs custom access assignments, arrange the mapping with the FAIR Wizard team and review the :ref:`login automation <login-automations>`.
 
 Test the connection
 ===================

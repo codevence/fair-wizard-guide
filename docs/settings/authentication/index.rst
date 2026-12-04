@@ -5,7 +5,7 @@ Configure sign-in methods in the organization's authentication settings. FAIR Wi
 Keep a tested administrative sign-in method when changing identity-provider settings.
 
 Use :doc:`internal` for internal authentication, :doc:`openid` for OpenID and :doc:`saml` for SAML/Shibboleth.
-A provider can also have a :doc:`login automation </administration/automations>` to assign profile details and access.
+A provider can also have a :ref:`login automation <login-automations>` to assign profile details and access.
 
 .. toctree::
    :maxdepth: 1

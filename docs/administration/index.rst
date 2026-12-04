@@ -1,7 +1,7 @@
 Administration
 **************
 
-In Administration, we can manage users, roles, the audit log and login automations. The available options depend on our role. Authentication, appearance, translations, project options and integrations are described under Settings.
+In Administration, we can manage users, roles, the audit log and automations. The available options depend on our role. Authentication, appearance, translations, project options and integrations are described under Settings.
 
 .. admonition:: With multiple workspaces
 
