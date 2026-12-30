@@ -16,12 +16,4 @@ We can revoke keys we no longer need in the Registry account settings.
 If you maintain a Registry connection or use a self-hosted instance, coordinate the endpoint and credential change with the FAIR Wizard team or your deployment administrator. The 5.0 Registry API does not provide general compatibility with older clients.
 For using imported content, see :doc:`/knowledge-models/library/import` and :doc:`/document-templates/library/import`.
 
-Earlier interface
-=================
-
-These screenshots show the 4.x interface. They will be replaced with 5.0 screenshots.
-
-.. figure:: /_static/earlier-interface/more/miscellaneous/fw-registry/fw-registry.png
-    :alt: FAIR Wizard Registry with a list of knowledge models.
-
-    **Outdated screenshot (4.x).** FAIR Wizard Registry with a list of knowledge models.
+.. TODO:: Add a screenshot of the current Registry knowledge model list.

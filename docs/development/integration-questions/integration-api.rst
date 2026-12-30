@@ -1,14 +1,11 @@
 Integration Question - API
 **************************
 
-:ref:`Integration question<integration-question>` can be connected to an external resource using its API. We can then search for the results from the external service using the FAIR Wizard questionnaire interface. The integration defines how selected results are displayed, including any link to the external service. The whole flow is denoted in the following diagram.
+:ref:`Integration question<integration-question>` can be connected to an external resource using its API. We can then search for the results from the external service using the FAIR Wizard questionnaire interface. The integration defines how selected results are displayed, including any link to the external service.
 
 We can use `Jinja2 templating language <https://jinja.palletsprojects.com/en/stable/>`_ to construct everything in integrations. We also have this :ref:`cheatsheet<jinja-cheatsheet>` available.
 
-.. figure:: /_static/earlier-interface/more/development/integration-questions/integration-api/api-integration.png
-    :alt: How integration question connected to, for example, FAIRsharing API works.
-
-    **Outdated screenshot (4.x).** How an API integration searches an external service.
+.. TODO:: Illustrate the API request and the results returned to the questionnaire.
 
 
 External Service Requirements

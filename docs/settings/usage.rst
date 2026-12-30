@@ -1,8 +1,10 @@
 Usage
 *****
 
-The Usage page shows how many projects, users, documents and files we have, along with reporting usage and plan limits.
-Limits are applied to the organization as a whole.
+The Usage page shows how much storage we use and how many projects, users, documents, data sources and automations we have. It also shows the Analytics synchronization counters and the limits for our plan.
+Limits apply to the organization as a whole. Project files, generated documents and document template files share the storage limit.
+
+For details of the last Analytics synchronization, see :doc:`analytics`.
 
 .. admonition:: With multiple workspaces
 
