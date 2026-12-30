@@ -13,7 +13,10 @@ Prefill a questionnaire
 #. Open the project and its :guilabel:`Questionnaire` tab.
 #. Choose :guilabel:`Actions` → :guilabel:`Prefill Questionnaire`.
 #. Upload one or more documents using :guilabel:`Choose Files` or drag and drop.
+#. Review your organization's AI policy and the Plugin Privacy Notice. Tick the checkbox to confirm you are authorized to upload and process the files.
 #. Click :guilabel:`Prefill`.
+
+If :guilabel:`Prefilling in progress` appears, wait for the current request to finish. If :guilabel:`Monthly limit reached` appears, the organization has used its allowance for the month.
 
 Processing can take several minutes. We receive an email when it is complete.
 

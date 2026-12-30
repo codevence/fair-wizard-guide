@@ -3,6 +3,8 @@ Internal
 
 Internal Settings allow us to enable or disable registration. Once turned off, users can only register using other ways, e.g. OpenID or SAML.
 
+Turning off :guilabel:`Non-Admin Login` restricts password sign-in to administrators. It does not disable sign-in through OpenID or SAML.
+
 We can also enable or disable Two-Factor Authentication (2FA) for users. If enabled, users will be required to enter a one-time code sent to their email address after entering their password.
 
 .. figure:: /_static/screenshots/5.0/guide/settings-authentication.png

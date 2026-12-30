@@ -1,14 +1,14 @@
 Connected Accounts
 ******************
 
-Connected accounts let us sign in to our FAIR Wizard account through a configured external identity provider.
+Connected accounts let us sign in to our FAIR Wizard account through a configured OpenID provider. SAML sign-in does not add a provider to this list.
 
 Connect an account
 ==================
 
 #. Sign in to the FAIR Wizard account we want to keep using.
 #. Open :guilabel:`User settings` → :guilabel:`Connected Accounts`.
-#. Under :guilabel:`Connect Account`, select the configured provider.
+#. Under :guilabel:`Connect Account`, select the OpenID provider.
 #. Complete the provider's authentication flow, then check that the connection appears in the list.
 
 Available providers are configured by the instance administrator. If the identity is already linked to a different FAIR Wizard account, contact the administrator to resolve it.

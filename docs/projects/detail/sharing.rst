@@ -118,6 +118,8 @@ The following video tutorial explains and showcases sharing options and tools th
     :width: 100%
     :align: center
 
+Document creation requires a signed-in editor or owner. The Metrics tab is available only when the instance enables the summary report.
+
 .. NOTE::
 
     Some sharing options may be disabled in the application settings and hidden for individual projects.
@@ -132,7 +134,7 @@ We can choose specific users from the FAIR Wizard and their project sharing role
 Visible by all other logged-in users
 ====================================
 
-We can enable the :guilabel:`Visible by other logged-in users` toggle to grant access without listing each user. In single-workspace mode, this applies to other signed-in users. With multiple workspaces, it applies to users who can access the project's workspace. Then, we can also choose what the users can do -- **view**, **comment**, or **edit** the project. We cannot grant **owner** access this way though.
+We can enable the :guilabel:`Visible by all other logged-in users` toggle to grant access without listing each user. In single-workspace mode, this applies to other signed-in users. With multiple workspaces, it applies to users who can access the project's workspace. Then, we can also choose what the users can do -- **view**, **comment**, or **edit** the project. We cannot grant **owner** access this way though.
 
 For an example project or :ref:`project template<project-templates>`, choose **view** access if other users should be able to use it without changing it.
 

@@ -27,10 +27,6 @@ The preview uses the default document template. If there is no default document 
 Download Preview
 ================
 
-Not all formats can be displayed in the web browser, for example a MS Word document. In that case, we'll be able to download the document instead of previewing it.
+If the browser cannot display a format, such as a Word document, download the preview and open it in a suitable application.
 
-.. figure:: /_static/earlier-interface/applications/data-management-planner/projects/list/detail/preview/download.png
-    :figclass: guide-screenshot
-    :alt: Some formats cannot be displayed in the web browser.
-
-    **Outdated screenshot (4.x).** Some formats cannot be displayed in the web browser.
+.. TODO:: Add a screenshot of the download option for a Word preview.
